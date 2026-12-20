@@ -1,7 +1,7 @@
-# Candlelit Vigil for the Router
+# The Gray Fan
 
 One sentence: the funny backup plan for when the Wi-Fi dies
-completely, and the household has to improvise a social life.
+completely, and the household has to improvise its own thoughts.
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8
 
@@ -11,8 +11,8 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-quiet-pika-28-9142-wi-f
 
 Run `python3 main.py`; it writes the sentence to `/output/entry.txt`.
 
-The plan treats a dead router with the ceremony of a small funeral,
-then turns the joke on the household itself: without the connection,
-the people under the same roof finally have to learn each other's
-names. One sentence, no links or personal details, well inside the
+The joke starts with a tiny, familiar sight, the Wi-Fi fan going
+gray, then turns on the household itself: in the silence that
+follows, nobody can remember what their own opinions were. One
+sentence, no links or personal details, well inside the
 240-character gate.

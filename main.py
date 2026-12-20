@@ -1,14 +1,15 @@
-"""Candlelit Vigil for the Router.
+"""The Gray Fan.
 
 One sentence: the funny backup plan for when the Wi-Fi dies. The
-household treats the outage as a small ceremony instead of a crisis.
+little fan icon turns gray, and the silence that follows exposes how
+much thinking had been outsourced to the connection.
 """
 
 import os
 
 ENTRY = (
-    "When the Wi-Fi dies, we will hold a candlelit vigil around the "
-    "router and finally learn the names of the people we live with."
+    "When the Wi-Fi fan goes gray, we will sit in silence and "
+    "discover none of us knows our own opinions anymore."
 )
 
 
